@@ -1,0 +1,83 @@
+{
+  "input": {
+    "workflow": {
+      "2": {
+        "inputs": {
+          "image": "universal_upscale_0_40388f8c-1a1c-4e71-9f32-8478e1945a98_0.jpg"
+        },
+        "class_type": "LoadImage",
+        "_meta": {
+          "title": "LoadImage"
+        }
+      },
+      "31": {
+        "inputs": {
+          "images": [
+            "45",
+            0
+          ]
+        },
+        "class_type": "PreviewImage",
+        "_meta": {
+          "title": "PreviewImage"
+        }
+      },
+      "32": {
+        "inputs": {
+          "text": "ai_photo_booth",
+          "images": [
+            "42",
+            0
+          ]
+        },
+        "class_type": "Save Image With Callback",
+        "_meta": {
+          "title": "Save Image With Callback"
+        }
+      },
+      "42": {
+        "inputs": {
+          "value": true,
+          "input_image": [
+            "45",
+            0
+          ],
+          "source_image": [
+            "2",
+            0
+          ],
+          "options": [
+            "43",
+            0
+          ]
+        },
+        "class_type": "ReActorFaceSwapOpt",
+        "_meta": {
+          "title": "ReActorFaceSwapOpt"
+        }
+      },
+      "43": {
+        "inputs": {
+          "text": "left-right"
+        },
+        "class_type": "ReActorOptions",
+        "_meta": {
+          "title": "ReActorOptions"
+        }
+      },
+      "45": {
+        "inputs": {
+          "text": "both are bodybuilders\n",
+          "images": [
+            "2",
+            0
+          ]
+        },
+        "class_type": "GeminiImageNode",
+        "_meta": {
+          "title": "GeminiImageNode"
+        }
+      }
+    }
+  }
+}
